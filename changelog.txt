@@ -1,2 +1,5 @@
+v.0.2.0
+- adds the episode count to show and season episodes
+
 v.0.1.0
-- first upload
+- adds a Custom.xml to colors and selects it when Bald is installed or updated
